@@ -1,0 +1,194 @@
+/* Frontier Deployment Engine — demo styling, per FDE-E-SBB-22 visual spec.
+   Dark theme, high contrast (~7:1), meeting-room-scale typography.
+   This is a simplified CSS pass for screenshot purposes — the full
+   shadcn/ui + Tailwind v4 build (Action E4) is the eventual real styling. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0A0A0A;
+  color: #F2F2F2;
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 20px;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 24px 0;
+  padding: 24px 32px 0 32px;
+}
+
+.persona-builder, .activity-queue-monitor {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
+
+.persona-list {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  padding: 0 32px;
+  margin-bottom: 24px;
+}
+
+.persona-list button {
+  background: #1A1A1A;
+  border: 2px solid #333;
+  color: #F2F2F2;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.accordion { padding: 0 32px; }
+
+.accordion-section {
+  border: 1px solid #333;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.accordion-header {
+  width: 100%;
+  text-align: left;
+  background: #1A1A1A;
+  color: #F2F2F2;
+  border: none;
+  padding: 20px 24px;
+  font-size: 24px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.accordion-body {
+  padding: 24px;
+  background: #141414;
+}
+
+.accordion-body input[type="text"],
+.accordion-body input:not([type="range"]),
+.accordion-body textarea,
+.accordion-body select {
+  width: 100%;
+  background: #0A0A0A;
+  border: 2px solid #444;
+  color: #F2F2F2;
+  padding: 16px;
+  font-size: 20px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.accordion-body textarea.monospace {
+  font-family: "SF Mono", Consolas, monospace;
+  min-height: 160px;
+}
+
+.tool-grid { display: flex; gap: 16px; flex-wrap: wrap; }
+
+.tool-card {
+  background: #0A0A0A;
+  border: 3px solid #444;
+  color: #ccc;
+  padding: 20px 28px;
+  border-radius: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.tool-card.enabled {
+  border-color: #3FA9F5;
+  color: #FFFFFF;
+  box-shadow: 0 0 16px rgba(63,169,245,0.5);
+}
+
+.hint { color: #999; font-size: 16px; margin-top: 8px; }
+
+.actions { padding: 24px 32px 0 32px; display: flex; gap: 16px; }
+
+.actions button {
+  font-size: 22px;
+  padding: 16px 32px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #3FA9F5;
+  color: #05213A;
+  font-weight: 700;
+}
+
+.actions button:disabled { background: #333; color: #777; }
+
+.error-banner {
+  margin: 16px 32px;
+  padding: 16px 24px;
+  background: #4A1414;
+  border: 2px solid #C0392B;
+  border-radius: 10px;
+  color: #FFB3B3;
+  font-size: 20px;
+}
+
+.test-result {
+  margin: 24px 32px 0 32px;
+  padding: 24px;
+  background: #14201A;
+  border: 2px solid #2ECC71;
+  border-radius: 10px;
+}
+
+/* --- Activity Queue Monitor --- */
+
+.metric-strip {
+  display: flex;
+  gap: 24px;
+  padding: 0 32px 24px 32px;
+}
+
+.metric {
+  background: #1A1A1A;
+  border-radius: 12px;
+  padding: 24px 40px;
+  text-align: center;
+}
+
+.metric-value { font-size: 56px; font-weight: 800; color: #3FA9F5; }
+.metric-label { font-size: 18px; color: #999; margin-top: 8px; }
+
+.timeline { padding: 0 32px; display: flex; flex-direction: column; gap: 16px; }
+
+.activity-span {
+  text-align: left;
+  background: #1A1A1A;
+  border: 3px solid #444;
+  border-radius: 10px;
+  padding: 20px 28px;
+  color: #F2F2F2;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-queued { border-color: #F5A623; }
+.status-running { border-color: #3FA9F5; box-shadow: 0 0 20px rgba(63,169,245,0.4); }
+.status-completed { border-color: #2ECC71; }
+.status-failed { border-color: #E74C3C; background: #2A1414; }
+
+.retry-indicator {
+  background: #3A2A0A;
+  color: #F5A623;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+
+.error-indicator { color: #E74C3C; font-size: 16px; }
+
+.empty-state { color: #777; padding: 0 32px; font-size: 20px; }
