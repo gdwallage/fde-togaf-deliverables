@@ -4,9 +4,9 @@
 
 A comprehensive, client- and supplier-generic **Enterprise Architecture Repository** built to **The TOGAF® Standard, 10th Edition** for the **Frontier Deployment Engine (FDE)** — a **portable, accreditable agentic AI appliance for regulated financial institutions**.
 
-The repository contains **100 structured Word (`.docx`) architecture deliverables** spanning Preliminary through Phases E & F, plus **5 illustrative Phase E reference code prototypes** (BPMN workflow, LangGraph conditional routing, and React UI components).
+The repository contains **100 structured Markdown (`.md`) architecture deliverables** spanning Preliminary through Phases E & F (converted from the original Word deliverable set for direct viewing and diffing on GitHub), plus **5 illustrative Phase E reference code prototypes** (BPMN workflow, LangGraph conditional routing, and React UI components).
 
-> **Generic Role Labels:** `"Supplier"` and `"Client"` are used throughout as generic role labels. Start with [`01_Phase_A_Architecture_Vision/FDE-A-10_Customisation-Guide.docx`](01_Phase_A_Architecture_Vision/FDE-A-10_Customisation-Guide.docx) to tailor the suite to a specific client or engagement.
+> **Generic Role Labels:** `"Supplier"` and `"Client"` are used throughout as generic role labels. Start with [`01_Phase_A_Architecture_Vision/FDE-A-10_Customisation-Guide.md`](01_Phase_A_Architecture_Vision/FDE-A-10_Customisation-Guide.md) to tailor the suite to a specific client or engagement.
 
 ---
 
@@ -41,31 +41,31 @@ flowchart TB
 ## Repository Structure & Deliverable Catalogue
 
 ### [`00_Preliminary_and_Indexes/`](00_Preliminary_and_Indexes/) — 9 Deliverables
-- `FDE-IDX-01_Document-Index.docx` — Master Architecture Repository Document Index
-- `FDE-IDX-02_Document-Hierarchy-Map.docx` — Document Hierarchy & Dependency Map
-- `FDE-PRE-01_Architecture-Principles.docx` — Architecture Principles (including `AP-04` Agent Harness)
-- `FDE-PRE-02_Organizational-Model-for-EA.docx` — Organisational Model for Enterprise Architecture
-- `FDE-PRE-03_Tailored-Architecture-Framework.docx` — Tailored TOGAF 10 Architecture Framework
-- `FDE-PRE-04_Request-for-Architecture-Work.docx` — Request for Architecture Work (RFAW v2)
-- `FDE-PRE-05_Architecture-Standards-Catalog.docx` — Architecture Standards Catalog
-- `FDE-PRE-06_Architecture-Repository-Definition.docx` — Architecture Repository Definition
-- `FDE-PRE-07_Decision-Log.docx` — Architecture Decision Log (ADR register)
+- `FDE-IDX-01_Document-Index.md` — Master Architecture Repository Document Index
+- `FDE-IDX-02_Document-Hierarchy-Map.md` — Document Hierarchy & Dependency Map
+- `FDE-PRE-01_Architecture-Principles.md` — Architecture Principles (including `AP-04` Agent Harness)
+- `FDE-PRE-02_Organizational-Model-for-EA.md` — Organisational Model for Enterprise Architecture
+- `FDE-PRE-03_Tailored-Architecture-Framework.md` — Tailored TOGAF 10 Architecture Framework
+- `FDE-PRE-04_Request-for-Architecture-Work.md` — Request for Architecture Work (RFAW v2)
+- `FDE-PRE-05_Architecture-Standards-Catalog.md` — Architecture Standards Catalog
+- `FDE-PRE-06_Architecture-Repository-Definition.md` — Architecture Repository Definition
+- `FDE-PRE-07_Decision-Log.md` — Architecture Decision Log (ADR register)
 
 ### [`01_Phase_A_Architecture_Vision/`](01_Phase_A_Architecture_Vision/) — 12 Deliverables
-- `FDE-A-01_Architecture-Vision.docx` · `FDE-A-02_Statement-of-Architecture-Work.docx` · `FDE-A-03_Capability-Assessment.docx`
-- `FDE-A-04_Communications-Plan.docx` · `FDE-A-05_Stakeholder-Map.docx` · `FDE-A-06_Architecture-Risk-Register.docx`
-- `FDE-A-07_Motivation-Catalog.docx` · `FDE-A-08_Executive-Summary-Investment-Briefing.docx` · `FDE-A-09_Assurance-Passport.docx`
-- `FDE-A-10_Customisation-Guide.docx` · `FDE-AB-01_Requirements-Catalog.docx` · `FDE-DIAG-00_Diagram-Catalogue.docx`
+- `FDE-A-01_Architecture-Vision.md` · `FDE-A-02_Statement-of-Architecture-Work.md` · `FDE-A-03_Capability-Assessment.md`
+- `FDE-A-04_Communications-Plan.md` · `FDE-A-05_Stakeholder-Map.md` · `FDE-A-06_Architecture-Risk-Register.md`
+- `FDE-A-07_Motivation-Catalog.md` · `FDE-A-08_Executive-Summary-Investment-Briefing.md` · `FDE-A-09_Assurance-Passport.md`
+- `FDE-A-10_Customisation-Guide.md` · `FDE-AB-01_Requirements-Catalog.md` · `FDE-DIAG-00_Diagram-Catalogue.md`
 
 ### [`02_Phase_B_Business_Architecture/`](02_Phase_B_Business_Architecture/) — 27 Deliverables
-- **Core & Operating Model:** `FDE-B-00_Business-Architecture.docx`, `FDE-B-OMC-01_Operating-Model-Canvas.docx`, `FDE-B-PROC-01_Level3-Business-Process-Decomposition.docx`, `FDE-B-SALES-01_Governance-Pack.docx`
+- **Core & Operating Model:** `FDE-B-00_Business-Architecture.md`, `FDE-B-OMC-01_Operating-Model-Canvas.md`, `FDE-B-PROC-01_Level3-Business-Process-Decomposition.md`, `FDE-B-SALES-01_Governance-Pack.md`
 - **Catalogs (`CAT-01` to `CAT-07`):** Organization/Actor, Driver/Goal/Objective, Role, Business Service/Function, Location, Process/Event/Control/Product, Contract/Measure
 - **Matrices (`MAT-01` to `MAT-02`):** Business Interaction, Actor/Role
 - **Diagrams (`DIA-02`, `DIA-04` to `DIA-06`, `DIA-08`):** Business Service/Information, Product Lifecycle, Business Use-Case, Organization Decomposition, Event
 - **Lifecycle & Operational Manuals (`LIFE-01` to `LIFE-03`, `MAN-01` to `MAN-06`):** Lifecycle Process Architecture, Engagement Build/Breakdown Runbook, Extended Engagement Operations, User Manual, Hardware Installation, First Software Install, Monitoring & Audit, Decommissioning, and Configuration Guides
 
 ### [`03_Phase_C_Data_Architecture/`](03_Phase_C_Data_Architecture/) — 7 Deliverables
-- `FDE-C-DATA-CAT-01_Data-Entity-Data-Component-Catalog.docx`
+- `FDE-C-DATA-CAT-01_Data-Entity-Data-Component-Catalog.md`
 - Matrices: Data Entity/Business Function (`MAT-01`), Application/Data (`MAT-02`)
 - Diagrams: Data Dissemination (`DIA-01`), Data Security (`DIA-02`), Data Migration (`DIA-03`), Data Lifecycle (`DIA-04`)
 
@@ -80,7 +80,7 @@ flowchart TB
 - Diagrams: Environments & Locations (`DIA-01`), Platform Decomposition (`DIA-02`), Processing (`DIA-03`), Networked Computing/Hardware (`DIA-04`), Communications Engineering (`DIA-05`)
 
 ### [`06_Phase_E_F_Solutions_and_Planning/`](06_Phase_E_F_Solutions_and_Planning/) — 22 Deliverables
-- **Architecture & Planning:** `FDE-E-HAR-01_Agent-Harness-Layer.docx`, `FDE-E-REF-01_Reference-Implementation-Annex.docx`, `FDE-PLAN-01_Master-Delivery-Plan.docx`
+- **Architecture & Planning:** `FDE-E-HAR-01_Agent-Harness-Layer.md`, `FDE-E-REF-01_Reference-Implementation-Annex.md`, `FDE-PLAN-01_Master-Delivery-Plan.md`
 - **Solution Building Blocks (`E-SBB-12` to `E-SBB-27`):** FastAPI Backend, Event Triggers, Local OCR Engine (+ Synthetic Test Results `14A`), MCP Tool Calling, OpenTelemetry, G-Eval, React SPA Frontend, Temporal, LangGraph, Neo4j, UX/UI Design Spec (+ Persona Builder `22A` & Activity Queue Monitor `22B`), Presidio, NeMo Guardrails, LiteLLM Gateway, Langfuse, Prometheus
 
 ### [`08_Reference_Code/`](08_Reference_Code/) — 5 Illustrative Phase E Prototypes
