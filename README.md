@@ -1,39 +1,112 @@
-# Frontier Deployment Engine — TOGAF® Deliverables (Generic Edition)
+# Frontier Deployment Engine — TOGAF® 10 Enterprise Architecture Deliverable Suite (Generic Edition)
 
-A complete, client- and supplier-generic Enterprise Architecture deliverable suite structured around **The TOGAF® Standard, 10th Edition**, covering Preliminary through Phase E/F plus illustrative Phase E reference code prototypes.
+> **Author & Owner:** Gary Wallage · **Licence:** Proprietary — All Rights Reserved ([`LICENSE`](LICENSE)). Viewing and evaluation only; licensed use by Gary Wallage only. Prepared under Gary Wallage's licence from The Open Group.
 
-> **Generic Role Labels:** `"Supplier"` and `"Client"` are used throughout as generic role labels. See `01_Phase_A_Architecture_Vision/FDE-A-10_Customisation-Guide.docx` for instructions on tailoring the suite to a specific organisation or engagement.
+A comprehensive, client- and supplier-generic **Enterprise Architecture Repository** built to **The TOGAF® Standard, 10th Edition** for the **Frontier Deployment Engine (FDE)** — a **portable, accreditable agentic AI appliance for regulated financial institutions**.
 
-## Repository Structure
+The repository contains **100 structured Word (`.docx`) architecture deliverables** spanning Preliminary through Phases E & F, plus **5 illustrative Phase E reference code prototypes** (BPMN workflow, LangGraph conditional routing, and React UI components).
 
-| Folder | ADM Phase / Scope | Contents |
-|---|---|---|
-| [`00_Preliminary_and_Indexes/`](00_Preliminary_and_Indexes/) | Preliminary & Indexes | 9 deliverables: Architecture Principles (`PRE-01`), Organisational Model (`PRE-02`), Tailored Architecture Framework (`PRE-03`), Request for Architecture Work (`PRE-04`), Standards Catalog (`PRE-05`), Repository Definition (`PRE-06`), Decision Log (`PRE-07`), Document Index (`IDX-01`), and Document Hierarchy Map (`IDX-02`) |
-| [`01_Phase_A_Architecture_Vision/`](01_Phase_A_Architecture_Vision/) | Phase A — Architecture Vision | 12 deliverables: Architecture Vision (`A-01`), Statement of Architecture Work (`A-02`), Capability Assessment (`A-03`), Communications Plan (`A-04`), Stakeholder Map (`A-05`), Architecture Risk Register (`A-06`), Motivation Catalog (`A-07`), Executive Summary & Investment Briefing (`A-08`), Assurance Passport (`A-09`), Customisation Guide (`A-10`), Requirements Catalog (`AB-01`), and Diagram Catalogue (`DIAG-00`) |
-| [`02_Phase_B_Business_Architecture/`](02_Phase_B_Business_Architecture/) | Phase B — Business Architecture | 27 deliverables: Business Architecture baseline (`B-00`), catalogs (`CAT-01` to `CAT-07`), matrices (`MAT-01` to `MAT-02`), diagrams (`DIA-02`, `DIA-04` to `DIA-06`, `DIA-08`), Operating Model Canvas (`OMC-01`), Level-3 Process Decomposition (`PROC-01`), Lifecycle & Engagement runbooks (`LIFE-01` to `LIFE-03`), Operational Manuals (`MAN-01` to `MAN-06`), and Governance Pack (`SALES-01`) |
-| [`03_Phase_C_Data_Architecture/`](03_Phase_C_Data_Architecture/) | Phase C — Data Architecture | 7 deliverables: Data Entity/Component Catalog (`CAT-01`), Data matrices (`MAT-01` to `MAT-02`), and Data diagrams (`DIA-01` to `DIA-04`) |
-| [`04_Phase_C_Application_Architecture/`](04_Phase_C_Application_Architecture/) | Phase C — Application Architecture | 14 deliverables: Application Portfolio & Interface Catalogs (`CAT-01` to `CAT-02`), Application matrices (`MAT-01` to `MAT-04`), and Application diagrams (`DIA-01` to `DIA-08`) |
-| [`05_Phase_D_Technology_Architecture/`](05_Phase_D_Technology_Architecture/) | Phase D — Technology Architecture | 9 deliverables: Technology Standards & Portfolio Catalogs (`CAT-01` to `CAT-02`), Technology matrices (`MAT-01` to `MAT-02`), and Technology diagrams (`DIA-01` to `DIA-05`) |
-| [`06_Phase_E_F_Solutions_and_Planning/`](06_Phase_E_F_Solutions_and_Planning/) | Phases E & F — Solutions & Planning | 22 deliverables: Agent Harness Layer (`E-HAR-01`), Reference Implementation Annex (`E-REF-01`), Solution Building Blocks (`E-SBB-12` to `E-SBB-27` including FastAPI, Event Triggers, Local OCR, MCP Tool Calling, OpenTelemetry, G-Eval, React SPA, Temporal, LangGraph, Neo4j, UX/UI, Presidio, NeMo Guardrails, LiteLLM, Langfuse, Prometheus), and Master Delivery Plan (`PLAN-01`) |
-| [`08_Reference_Code/`](08_Reference_Code/) | Phase E — Reference Code | 5 illustrative prototypes: `sample-workflow.bpmn`, `conditional_edge_prototype.py`, `ActivityQueueMonitor.tsx`, `PersonaBuilder.tsx`, and `demo_styles.css` |
+> **Generic Role Labels:** `"Supplier"` and `"Client"` are used throughout as generic role labels. Start with [`01_Phase_A_Architecture_Vision/FDE-A-10_Customisation-Guide.docx`](01_Phase_A_Architecture_Vision/FDE-A-10_Customisation-Guide.docx) to tailor the suite to a specific client or engagement.
 
-## Release Notes (v0.2)
+---
 
-See [`README_and_Change_Log.md`](README_and_Change_Log.md) for the full release summary and caveats:
+## Architecture Overview & ADM Coverage
 
-- Fully client- and supplier-generic across Phases A–D; Phase E Solution Building Blocks (`FDE-E-SBB-*`) and `FDE-E-REF-01` retain informative reference technology choices.
-- Gate-based Master Delivery Plan (`G0` to `G4`).
-- Hardware specified as a class (single workstation-tower GPU, 72–96 GB with ECC).
-- Added Assurance Passport (`A-09`), Customisation Guide (`A-10`), Repository Definition (`PRE-06`), Decision Log (`PRE-07`), Agent Harness Layer (`E-HAR-01`), and Reference Implementation Annex (`E-REF-01`).
+```mermaid
+flowchart TB
+    PRE["00 Preliminary & Indexes\n9 Deliverables\nPrinciples · EA Org · Tailored Framework\nRFAW · Standards · Repository · Decision Log"]
+    PA["01 Phase A — Architecture Vision\n12 Deliverables\nVision · SOW · Capabilities · Stakeholders\nRisk Register · Assurance Passport · Requirements"]
+    PB["02 Phase B — Business Architecture\n27 Deliverables\nOperating Model · L3 Processes · Catalogs\nMatrices · Diagrams · Ops Manuals · Governance"]
+    PCD["03 Phase C — Data Architecture\n7 Deliverables\nData Catalog · Matrices · Dissemination,\nSecurity, Migration & Lifecycle Diagrams"]
+    PCA["04 Phase C — Application Architecture\n14 Deliverables\nApp Portfolio & Interface Catalogs\nMatrices · Communication & Migration Diagrams"]
+    PD["05 Phase D — Technology Architecture\n9 Deliverables\nTech Standards & Portfolio · Workstation Tower\n(Single 72–96 GB ECC GPU Class)"]
+    PEF["06 Phases E & F — Solutions & Planning\n22 Deliverables\nAgent Harness Layer · 16 SBBs (FastAPI, Temporal,\nLangGraph, Neo4j, MCP, LiteLLM, Presidio, NeMo)\nGate-Based Master Delivery Plan (G0–G4)"]
+    CODE["08 Reference Code\n5 Illustrative Prototypes\nBPMN · Python (LangGraph) · React TSX · CSS"]
 
-## Caveats
+    PRE --> PA --> PB
+    PB --> PCD & PCA
+    PCD & PCA --> PD --> PEF --> CODE
+```
 
-- Regulatory clause numbers are unverified and require legal sign-off before external use.
-- Documents referenced in the master index but absent from the source set (e.g. `FDE-E-SBB-01` to `11`, `28` to `30`, and Phase F/G items) are not included.
-- Phase E SBB text and diagrams-in-text should be reviewed against target harness and spike outcomes before implementation.
+### Target Appliance & Reference Stack Highlights
+- **Hardware Class:** Single workstation-tower GPU (72–96 GB VRAM with ECC), designed for portable, on-premises / air-gappable deployment in regulated environments (prior dual-GPU design documented as discarded in the Decision Log).
+- **Agent Harness & Orchestration:** Model-agnostic Agent Harness Layer (`FDE-E-HAR-01`), **Temporal** durable workflow execution (`E-SBB-19`), **LangGraph** stateful agent graphs (`E-SBB-20`), **FastAPI** backend (`E-SBB-12`), **MCP Tool Calling** (`E-SBB-15`), **Event Triggers** (`E-SBB-13`), and **LiteLLM Gateway** (`E-SBB-25`).
+- **Data, Knowledge & Ingestion:** **Neo4j** knowledge graph (`E-SBB-21`) and **Local OCR Engine** (`E-SBB-14` & synthetic test results `E-SBB-14A`).
+- **Safety, Compliance & Observability:** **Microsoft Presidio** PII redaction (`E-SBB-23`), **NVIDIA NeMo Guardrails** (`E-SBB-24`), **G-Eval** automated evaluation (`E-SBB-17`), **OpenTelemetry** (`E-SBB-16`), **Langfuse** LLM tracing (`E-SBB-26`), and **Prometheus** metrics (`E-SBB-27`).
+- **User Experience:** **React SPA Frontend** (`E-SBB-18`), UX/UI Design Specification (`E-SBB-22`), **Persona Builder** (`E-SBB-22A`), and **Activity Queue Monitor** (`E-SBB-22B`).
+- **Delivery Governance:** Gate-based **Master Delivery Plan** (`FDE-PLAN-01`, Gates **G0–G4**), **Assurance Passport** (`FDE-A-09`), and **NIST SP 800-88 Rev. 2** / **PDPL** conditional-transfer requirements.
 
-## Licence & Trademarks
+---
 
-Personal work by Gary Wallage, prepared under an Open Group licence for The TOGAF® Standard. See [`LICENSE`](LICENSE) for repository licensing terms.
+## Repository Structure & Deliverable Catalogue
 
-TOGAF® is a registered trademark of The Open Group. Not endorsed by The Open Group.
+### [`00_Preliminary_and_Indexes/`](00_Preliminary_and_Indexes/) — 9 Deliverables
+- `FDE-IDX-01_Document-Index.docx` — Master Architecture Repository Document Index
+- `FDE-IDX-02_Document-Hierarchy-Map.docx` — Document Hierarchy & Dependency Map
+- `FDE-PRE-01_Architecture-Principles.docx` — Architecture Principles (including `AP-04` Agent Harness)
+- `FDE-PRE-02_Organizational-Model-for-EA.docx` — Organisational Model for Enterprise Architecture
+- `FDE-PRE-03_Tailored-Architecture-Framework.docx` — Tailored TOGAF 10 Architecture Framework
+- `FDE-PRE-04_Request-for-Architecture-Work.docx` — Request for Architecture Work (RFAW v2)
+- `FDE-PRE-05_Architecture-Standards-Catalog.docx` — Architecture Standards Catalog
+- `FDE-PRE-06_Architecture-Repository-Definition.docx` — Architecture Repository Definition
+- `FDE-PRE-07_Decision-Log.docx` — Architecture Decision Log (ADR register)
+
+### [`01_Phase_A_Architecture_Vision/`](01_Phase_A_Architecture_Vision/) — 12 Deliverables
+- `FDE-A-01_Architecture-Vision.docx` · `FDE-A-02_Statement-of-Architecture-Work.docx` · `FDE-A-03_Capability-Assessment.docx`
+- `FDE-A-04_Communications-Plan.docx` · `FDE-A-05_Stakeholder-Map.docx` · `FDE-A-06_Architecture-Risk-Register.docx`
+- `FDE-A-07_Motivation-Catalog.docx` · `FDE-A-08_Executive-Summary-Investment-Briefing.docx` · `FDE-A-09_Assurance-Passport.docx`
+- `FDE-A-10_Customisation-Guide.docx` · `FDE-AB-01_Requirements-Catalog.docx` · `FDE-DIAG-00_Diagram-Catalogue.docx`
+
+### [`02_Phase_B_Business_Architecture/`](02_Phase_B_Business_Architecture/) — 27 Deliverables
+- **Core & Operating Model:** `FDE-B-00_Business-Architecture.docx`, `FDE-B-OMC-01_Operating-Model-Canvas.docx`, `FDE-B-PROC-01_Level3-Business-Process-Decomposition.docx`, `FDE-B-SALES-01_Governance-Pack.docx`
+- **Catalogs (`CAT-01` to `CAT-07`):** Organization/Actor, Driver/Goal/Objective, Role, Business Service/Function, Location, Process/Event/Control/Product, Contract/Measure
+- **Matrices (`MAT-01` to `MAT-02`):** Business Interaction, Actor/Role
+- **Diagrams (`DIA-02`, `DIA-04` to `DIA-06`, `DIA-08`):** Business Service/Information, Product Lifecycle, Business Use-Case, Organization Decomposition, Event
+- **Lifecycle & Operational Manuals (`LIFE-01` to `LIFE-03`, `MAN-01` to `MAN-06`):** Lifecycle Process Architecture, Engagement Build/Breakdown Runbook, Extended Engagement Operations, User Manual, Hardware Installation, First Software Install, Monitoring & Audit, Decommissioning, and Configuration Guides
+
+### [`03_Phase_C_Data_Architecture/`](03_Phase_C_Data_Architecture/) — 7 Deliverables
+- `FDE-C-DATA-CAT-01_Data-Entity-Data-Component-Catalog.docx`
+- Matrices: Data Entity/Business Function (`MAT-01`), Application/Data (`MAT-02`)
+- Diagrams: Data Dissemination (`DIA-01`), Data Security (`DIA-02`), Data Migration (`DIA-03`), Data Lifecycle (`DIA-04`)
+
+### [`04_Phase_C_Application_Architecture/`](04_Phase_C_Application_Architecture/) — 14 Deliverables
+- Catalogs: Application Portfolio (`CAT-01`), Interface (`CAT-02`)
+- Matrices: Application/Organization (`MAT-01`), Role/Application (`MAT-02`), Application/Function (`MAT-03`), Application Interaction (`MAT-04`)
+- Diagrams: Application Communication (`DIA-01`), User Location (`DIA-02`), Use-Case (`DIA-03`), Enterprise Manageability (`DIA-04`), Process/Application Realization (`DIA-05`), Software Engineering (`DIA-06`), Application Migration (`DIA-07`), Software Distribution (`DIA-08`)
+
+### [`05_Phase_D_Technology_Architecture/`](05_Phase_D_Technology_Architecture/) — 9 Deliverables
+- Catalogs: Technology Standards (`CAT-01`), Technology Portfolio (`CAT-02`)
+- Matrices: Technology/Business Function (`MAT-01`), Application/Technology (`MAT-02`)
+- Diagrams: Environments & Locations (`DIA-01`), Platform Decomposition (`DIA-02`), Processing (`DIA-03`), Networked Computing/Hardware (`DIA-04`), Communications Engineering (`DIA-05`)
+
+### [`06_Phase_E_F_Solutions_and_Planning/`](06_Phase_E_F_Solutions_and_Planning/) — 22 Deliverables
+- **Architecture & Planning:** `FDE-E-HAR-01_Agent-Harness-Layer.docx`, `FDE-E-REF-01_Reference-Implementation-Annex.docx`, `FDE-PLAN-01_Master-Delivery-Plan.docx`
+- **Solution Building Blocks (`E-SBB-12` to `E-SBB-27`):** FastAPI Backend, Event Triggers, Local OCR Engine (+ Synthetic Test Results `14A`), MCP Tool Calling, OpenTelemetry, G-Eval, React SPA Frontend, Temporal, LangGraph, Neo4j, UX/UI Design Spec (+ Persona Builder `22A` & Activity Queue Monitor `22B`), Presidio, NeMo Guardrails, LiteLLM Gateway, Langfuse, Prometheus
+
+### [`08_Reference_Code/`](08_Reference_Code/) — 5 Illustrative Phase E Prototypes
+| File | Purpose |
+|---|---|
+| [`sample-workflow.bpmn`](08_Reference_Code/sample-workflow.bpmn) | Illustrative BPMN 2.0.2 agentic workflow definition |
+| [`conditional_edge_prototype.py`](08_Reference_Code/conditional_edge_prototype.py) | Python prototype demonstrating conditional routing in an agent graph |
+| [`ActivityQueueMonitor.tsx`](08_Reference_Code/ActivityQueueMonitor.tsx) | React/TypeScript prototype for monitoring queued agent activities (`E-SBB-22B`) |
+| [`PersonaBuilder.tsx`](08_Reference_Code/PersonaBuilder.tsx) | React/TypeScript prototype for configuring agent personas (`E-SBB-22A`) |
+| [`demo_styles.css`](08_Reference_Code/demo_styles.css) | Companion stylesheet for the UI prototypes |
+
+---
+
+## Release Notes & Caveats (v0.2)
+
+See [`README_and_Change_Log.md`](README_and_Change_Log.md) for the complete change log:
+- Regulatory clause numbers are unverified and require legal sign-off before external deployment.
+- Documents referenced in `FDE-IDX-01` that are not part of this release (e.g. `FDE-E-SBB-01` to `11`, `28` to `30`, and Phase F/G items) are intentionally omitted.
+- Phase E SBBs and diagrams-in-text should be validated against target harness and spike outcomes prior to build.
+
+---
+
+## Licence & Ownership
+
+**Copyright © 2026 Gary Wallage. All Rights Reserved.**
+
+This repository and all of its contents are **proprietary** and **not open-source or freeware**. Publication on GitHub is for viewing and evaluation only. Any operational, commercial, organisational, or derivative use requires an express written licence from **Gary Wallage**. See [`LICENSE`](LICENSE) for full terms.
+
+TOGAF® is a registered trademark of The Open Group. Prepared under Gary Wallage's licence from The Open Group. Not endorsed by The Open Group.
